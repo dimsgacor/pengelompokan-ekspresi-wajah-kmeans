@@ -1,18 +1,3 @@
-"""
-Pengujian stabilitas K-Means E1 untuk penelitian ekspresi wajah.
-
-Cara menjalankan:
-1. Simpan file ini di folder utama proyek:
-   D:\Penelitian_Ekspresi_wajah
-2. Pastikan file CSV tersedia di:
-   D:\Penelitian_Ekspresi_wajah\hasil_ekstraksi\fitur_wajah_eksperimen_e.csv
-3. Buka terminal pada folder utama proyek, lalu jalankan:
-   python uji_stabilitas_e1.py
-
-Skrip ini hanya membaca CSV sumber dan membuat folder keluaran baru.
-Tidak mengubah CSV sumber maupun hasil eksperimen E1 yang sudah ada.
-"""
-
 from pathlib import Path
 from itertools import combinations
 import sys
