@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Dataset dan data pribadi penelitian
+dataset_foto/
+dataset_label_manual/
+
+# Hasil ekstraksi dan preprocessing
+hasil_ekstraksi/
+hasil_preprocessing/
+
+# Hasil eksperimen
+hasil_kmeans_eksperimen_e/
+
+# Model MediaPipe
+*.task
+
+# File data individual
+*.csv
